@@ -8,6 +8,10 @@ export default function Home() {
     <div className="flex flex-col items-center gap-16 text-center">
       <section className="flex flex-col lg:flex-row items-center justify-between gap-12 w-full text-left">
         <div className="flex-1 space-y-6">
+          <div className="inline-flex flex-col items-start px-4 py-2 bg-purple/10 border border-purple/20 rounded-xl mb-6 backdrop-blur-sm animate-fade-in">
+            <span className="text-xs font-semibold text-purple uppercase tracking-wider">Created By</span>
+            <span className="text-sm font-medium text-purple-dark">Md. Mohsin • ID: 252925986</span>
+          </div>
           <h1 className="text-5xl md:text-7xl font-bold text-purple-dark purple-glow animate-fade-in">
             Manage Your Time, <br />
             <span className="text-purple">Master Your Life</span>
